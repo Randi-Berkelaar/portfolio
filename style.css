@@ -651,16 +651,9 @@ h2 {
   justify-content: space-between;
   padding: 28px;
   background: #fff;
-  border: 1px solid rgba(28, 38, 40, .08);
   border-radius: var(--radius);
   box-shadow: 0 14px 36px rgba(28, 38, 40, .05);
   transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
-}
-
-.testimonial-card:hover {
-  transform: translateY(-4px);
-  border-color: var(--orange-soft);
-  box-shadow: 0 22px 44px rgba(28, 38, 40, .09);
 }
 
 .testimonial-top {
