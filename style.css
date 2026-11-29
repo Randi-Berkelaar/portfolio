@@ -634,6 +634,113 @@ h2 {
   margin-top: 36px;
 }
 
+/* ================= TESTIMONIALS ================= */
+.testimonials {
+  padding: 80px 0 80px;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid rgba(28, 38, 40, .08);
+  border-radius: var(--radius);
+  box-shadow: 0 14px 36px rgba(28, 38, 40, .05);
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--orange-soft);
+  box-shadow: 0 22px 44px rgba(28, 38, 40, .09);
+}
+
+.testimonial-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.quote-mark {
+  font-family: var(--font-display);
+  font-size: 56px;
+  line-height: .8;
+  color: var(--orange);
+}
+
+.testimonial-top .tag {
+  margin-bottom: 0;
+  background: var(--orange-soft);
+  color: var(--ink);
+}
+
+.testimonial-text {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+  margin-bottom: 24px;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(28, 38, 40, .08);
+}
+
+.author-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  font-family: var(--font-display);
+  font-size: 19px;
+  color: #fff;
+  background: linear-gradient(125deg, rgb(255, 158, 97) 0%, rgb(255, 81, 0) 50%, rgb(255, 94, 0) 100%);
+}
+
+.testimonial-author strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.testimonial-author span {
+  display: block;
+  font-size: 13px;
+  color: #5b6e73;
+}
+
+@media (max-width: 1024px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonial-card {
+    padding: 24px;
+  }
+}
+
 /* ================= CONTACT + FOOTER ================= */
 .dark-zone {
   position: relative;
@@ -1311,6 +1418,7 @@ h2 {
 }
 
 @media (max-width: 680px) {
+
   .project-specs,
   .case-gallery {
     grid-template-columns: 1fr;
